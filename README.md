@@ -1,5 +1,13 @@
 # Ctrl+Alt+Destroy  
 
+> [!NOTE]
+> Este repositorio fue el **punto de partida** del proyecto (septiembre de 2025) y ya no se actualiza.
+> Por indicación del profesor, el desarrollo continuó en el GitLab de la asignatura, que es el repositorio oficial del equipo.
+>
+> - **Repositorio oficial (GitLab):** [epse-usc/Ctrl-Alt-Destroy](https://gitlab.com/epse-usc/Ctrl-Alt-Destroy)
+> - **Proyecto completo en GitHub** (código, PCB, modelos 3D y web de documentación): [liln0e/Ctrl-Alt-Destroy](https://github.com/liln0e/Ctrl-Alt-Destroy)
+> - **Web del robot:** [battlebots.robotica.gal/Ctrl-Alt-Destroy](https://battlebots.robotica.gal/Ctrl-Alt-Destroy/)
+
 ## Integrantes del equipo  
 - **Carmen Sestelo Arias** – GitHub: [@carmensesteloarias](https://github.com/carmensesteloarias) – Rol: Desarrollo de software  
 - **Brais Maciñeiras Pena** – GitHub: [@braisiiito](https://github.com/braisiiito) – Rol: Responsable de comunicaciones, coordinación y portavoz (además encargado de subir el código a GitHub)  
@@ -15,4 +23,6 @@
 
 ## Repositorio  
 Este repositorio servirá para ir subiendo los avances del proyecto de forma regular.  
-Enlace al repositorio: [BattleBot](https://github.com/carmensesteloarias/BattleBot)
+Enlace al repositorio: [BattleBot](https://github.com/carmensesteloarias/BattleBot)  
+
+El desarrollo continúa en [GitLab](https://gitlab.com/epse-usc/Ctrl-Alt-Destroy) y en [liln0e/Ctrl-Alt-Destroy](https://github.com/liln0e/Ctrl-Alt-Destroy).
