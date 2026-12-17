@@ -21,8 +21,7 @@
 - **Hardware / coordinación** → Brais (también portavoz)  
 - **Diseño** → Noe  
 
-## Repositorio  
-Este repositorio servirá para ir subiendo los avances del proyecto de forma regular.  
+## Repositorio  Este repositorio conserva la documentación inicial del proyecto y se mantiene como referencia histórica.  
 Enlace al repositorio: [BattleBot](https://github.com/carmensesteloarias/BattleBot)  
 
 El desarrollo continúa en [GitLab](https://gitlab.com/epse-usc/Ctrl-Alt-Destroy) y en [liln0e/Ctrl-Alt-Destroy](https://github.com/liln0e/Ctrl-Alt-Destroy).
